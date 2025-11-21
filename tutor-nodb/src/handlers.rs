@@ -2,8 +2,7 @@ use actix_web::{web, HttpResponse};
 use chrono::Utc;
 
 use crate::{models::Course, state::AppState};
-use super::models::Course;
-use chrono::Utc;
+
 // GET /health
 
 pub async fn health_check_handler(app_state: web::Data<AppState>) -> HttpResponse {
