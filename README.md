@@ -10,6 +10,12 @@ The code follows the Chapter 3 architecture from *Rust Servers, Services, and Ap
 - Shared application state (`AppState`) for health info and course data
 - Handlers and routes separated into their own modules
 
+When running this project keep in mind that all data is stored in memory (Mutex<Vec<Course>>) and is lost when the server restarts.
+
+There is no database, and  persistent storage in this version.
+
+This implementation is focused on demonstrating RESTful API design and Actix Web handlers/state.
+
 ---
 
 ## Project Structure
